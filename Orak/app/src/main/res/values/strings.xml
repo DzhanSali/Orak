@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Orak</string>
+    <string name="partner_name">Partner name</string>
+    <string name="phone_number">Partner phone number</string>
+    <string name="address">Partner address</string>
+    <string name="bulstat">Partner BULSTAT</string>
+    <string name="email">Partner email</string>
+    <string name="ID">Partner ID</string>
+    <string name="update">Update Partner</string>
+    <string name="save_changes">Save</string>
+</resources>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/update_activity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/name_change"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="40dp"
+        android:layout_marginHorizontal="20dp"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:padding="8dp"
+        android:inputType="textNoSuggestions"
+        android:autofillHints="name"
+        android:hint="@string/partner_name">
+    </EditText>
+
+    <EditText
+        android:id="@+id/phone_change"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginHorizontal="20dp"
+        android:textAlignment="center"
+        android:textSize="25sp"
+        android:textStyle="italic"
+        android:hint="@string/phone_number"
+        android:padding="8dp"
+        android:autofillHints="phone"
+        android:inputType="phone">
+    </EditText>
+
+    <TextView
+        android:id="@+id/id_change"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="20dp"
+        android:textAlignment="center"
+        android:textSize="25sp"
+        android:textStyle="italic"
+        android:text="@string/ID"
+        android:padding="8dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/email_change"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="20dp"
+        android:textAlignment="center"
+        android:textSize="25sp"
+        android:textStyle="italic"
+        android:hint="@string/email"
+        android:padding="8dp"
+        android:inputType="textEmailAddress"
+        android:autofillHints="emailAddress">
+    </EditText>
+
+    <EditText
+        android:id="@+id/address_change"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginHorizontal="20dp"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textStyle="italic"
+        android:hint="@string/address"
+        android:padding="8dp"
+        android:inputType="text">
+    </EditText>
+
+    <EditText
+        android:id="@+id/bulstat_change"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="20dp"
+        android:textAlignment="center"
+        android:textSize="25sp"
+        android:textStyle="italic"
+        android:hint="@string/bulstat"
+        android:padding="8dp"
+        android:inputType="text">
+    </EditText>
+
+    <Button
+        android:id="@+id/btnUpdate_updateActivity"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="20dp"
+        android:insetLeft="50dp"
+        android:insetRight="50dp"
+        android:textSize="16sp"
+        android:text="@string/save_changes">
+    </Button>
+
+</LinearLayout>
